@@ -1,4 +1,4 @@
-Copyright (c) 2018, Mnheia <mnheia@gmail.com>
+Copyright (c) 2018 Mnheia
 
 # check_daikin_ac_temp
 Nagios plugins to check inside temperature, outside temperature and power state on a Daikin AC.
